@@ -1,0 +1,39 @@
+:root{color-scheme:light;--ink:#10243a;--muted:#496076;--line:#d8e2ec;--paper:#f3f7fa;--accent:#056b65;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.65 "Aptos","Segoe UI",system-ui,sans-serif}
+a{color:var(--accent);text-underline-offset:.2em}
+h1,h2,h3,p,figure{margin:0}
+.wrap{width:min(1160px,calc(100% - 3rem));margin:auto}
+header{background:#10243a;color:white}
+.bar,footer{display:flex;justify-content:space-between;gap:1rem;align-items:center;padding:1rem 0}
+.bar a{color:white}.brand{font-weight:700;text-decoration:none}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:3.5rem;padding:5rem 0 4rem}
+.hero h1{font-size:clamp(3.1rem,7vw,6rem);line-height:.92;letter-spacing:-.075em;margin:.6rem 0 1.4rem}
+.context{font-size:.88rem;color:var(--accent);font-weight:750;letter-spacing:.04em}
+.lede{max-width:34rem;color:var(--muted);font-size:1.18rem;margin-bottom:1.25rem}
+.hero img,.project-image,video{display:block;max-width:100%;border-radius:.55rem;background:white}
+.hero figure{background:#e4ecf3;padding:1rem;border-radius:.8rem}
+.hero img{width:100%;height:19rem;object-fit:contain}
+figcaption{margin-top:.45rem;color:var(--muted);font-size:.9rem}
+.button{display:inline-block;background:#eef7f6;border:1px solid #badad6;border-radius:.3rem;padding:.42rem .75rem;color:#075953;text-decoration:none;font-weight:650}
+.button:hover,.button:focus-visible{background:#d6eeeb}.button small{margin-left:.35rem}
+.primary{background:#056b65;color:white;border-color:#056b65}.primary:hover,.primary:focus-visible{background:#034e4a;color:white}
+.layout{display:grid;grid-template-columns:14rem minmax(0,1fr);gap:2.5rem;align-items:start}
+aside{position:sticky;top:1rem}
+nav h2{font-size:1.06rem}nav ul{list-style:none;margin:.5rem 0;padding:0}
+nav a{display:block;padding:.34rem .25rem;font-size:.95rem}
+article{border:1px solid var(--line);border-radius:.8rem;padding:clamp(1.15rem,3vw,2.2rem);background:white;margin-bottom:1.25rem;scroll-margin-top:1rem}
+article:target{outline:3px solid #80c7bf;outline-offset:2px}
+article h2{font-size:clamp(1.6rem,4vw,2.35rem);line-height:1.1;letter-spacing:-.035em;margin:.3rem 0 .6rem}
+.intro{font-size:1.16rem;color:var(--muted);margin-bottom:1rem}
+article h3{font-size:1rem;margin-top:1rem}
+.project-image{width:100%;max-height:21rem;object-fit:contain;border:1px solid var(--line)}
+.tools,.resources,video{margin-top:1.1rem}.tools{color:var(--muted)}
+.resources{display:flex;gap:.55rem;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);margin-top:2rem}
+.skip{position:absolute;transform:translateY(-150%);background:white;padding:.5rem;z-index:10}
+.skip:focus{transform:translateY(0)}
+@media(max-width:800px){.wrap{width:calc(100% - 2rem)}.hero,.layout{grid-template-columns:1fr;gap:1.2rem}.hero{padding:2.5rem 0}.hero img{height:auto;max-height:16rem}aside{position:static}nav ul{columns:2}}
+@media(max-width:420px){nav ul{columns:1}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
